@@ -98,7 +98,7 @@ class Core(mra_lib.Core):
     # same table bytes as the set named (read in MAME)
     HISCORE_FROM = {"ddragona": "ddragon", "ddragon2j": "ddragon2", "ddragon2bl": "ddragon2", "toffya": "toffy",
                     "xsleenaba": "xsleena", "xsleenabb": "xsleena", "stoffy": "toffy", "stoffyu": "toffy"}
-    _DD, _LR = {1: "Kick", 2: "Jump", 3: "Punch"}, {1: "Left Attack", 2: "Jump", 3: "Right Attack"}     # seen in MAME
+    _DD, _LR = {1: "Kick", 2: "Jump", 3: "Punch"}, {1: "Right Attack", 2: "Left Attack", 3: "Jump"}     # _LR: names of pad A, B, X after the swap in the top level (joy0_b)
     BUTTONS_BY_MACHINE = {"ddragon": _DD, "ddragonbl": _DD, "ddragonbla": _DD, "ddragon2": _LR, "chinagat": _LR,
                           "saiyugoub1": _LR, "saiyugoub2": _LR, "xsleena": {1: "Fire", 2: "Jump"}, "xsleenab": {1: "Fire", 2: "Jump"}}
     FOUR_PLAYERS = True

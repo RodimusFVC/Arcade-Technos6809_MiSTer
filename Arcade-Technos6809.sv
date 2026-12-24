@@ -245,7 +245,11 @@ ctl_stick_dirs #(.MODE(0), .THRESH(7'd48)) rstick_2(.stick(joystick_r_analog_2),
 ctl_stick_dirs #(.MODE(0), .THRESH(7'd48)) rstick_3(.stick(joystick_r_analog_3), .dir(rstick3));
 
 wire [35:0] ctl36;
-ctl_ids ids(.joy0(joystick_0), .joy1(joystick_1), .kb(kb), .dir1(dir1), .dir2(dir2),
+// Double Dragon II, China Gate: pad A = Right Attack (button 3), B = Left Attack (button 1), X = Jump (button 2)
+wire        pad_lr = game_var == 8'd2 || game_var == 8'd3;
+wire [15:0] joy0_b = pad_lr ? {joystick_0[15:7], joystick_0[4], joystick_0[6], joystick_0[5], joystick_0[3:0]} : joystick_0;
+wire [15:0] joy1_b = pad_lr ? {joystick_1[15:7], joystick_1[4], joystick_1[6], joystick_1[5], joystick_1[3:0]} : joystick_1;
+ctl_ids ids(.joy0(joy0_b), .joy1(joy1_b), .kb(kb), .dir1(dir1), .dir2(dir2),
             .coin1(coin1), .coin2(coin2), .coin3(coin3), .ctl(ctl36));
 wire [22:0] ctl34;
 ctl_ids34 ids34(.joy2(joystick_2), .joy3(joystick_3), .dir3(dir3), .dir4(dir4), .coin4(coin4), .ctl(ctl34));

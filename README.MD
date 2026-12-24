@@ -64,7 +64,7 @@ Default MiSTer gamepad mapping:
 | Games | D-Pad / Joystick | A | B | X | Select | Start | Right Shoulder | Left Shoulder |
 |-------|------------------|---|---|---|--------|-------|----------------|---------------|
 | Battle Lane! Vol. 5 | Move (8-way) | Fire | Button 2 | – | Insert Coin | 1 Player Start | 2 Player Start | Pause |
-| China Gate, Double Dragon II: The Revenge | Move (8-way) | Left Attack | Jump | Right Attack | Insert Coin | 1 Player Start | 2 Player Start | Pause |
+| China Gate, Double Dragon II: The Revenge | Move (8-way) | Right Attack | Left Attack | Jump | Insert Coin | 1 Player Start | 2 Player Start | Pause |
 | Dangerous Dungeons, Dark Tower, Super Toffy, Toffy | Move (4-way) | Fire | Button 2 | Button 3 | Insert Coin | 1 Player Start | 2 Player Start | Pause |
 | Double Dragon | Move (8-way) | Kick | Jump | Punch | Insert Coin | 1 Player Start | 2 Player Start | Pause |
 | Thunder Strike | Move (8-way) | Fire | Button 2 | Button 3 | Insert Coin | 1 Player Start | 2 Player Start | Pause |
