@@ -1,7 +1,7 @@
 //============================================================================
 //  d2_board - Double Dragon II
 //  Copyright (C) 2026 Rodimus
-//  Based on MAME ddragon.cpp (BSD-3-Clause, Philip Bennett, Carlos A. Lozano, Rob Rosenbrock, Phil Stroffolino, Ernesto Corvi, David Haywood)
+//  Based on MAME ddragon.cpp (BSD-3-Clause, Philip Bennett, Carlos A. Lozano, Rob Rosenbrock, Phil Stroffolino, Ernesto Corvi, David Haywood, R. Belmont)
 //
 //  RAM pool: 0 work (B hiscore), 1 sound, 3 text, 4 background, 5 shared (A main, B sprite CPU), 6 sprites, 7 palette.
 //  ROM readers: 0 main, 2 sound; the sprite CPU's program comes through the row cache (subrom_*).

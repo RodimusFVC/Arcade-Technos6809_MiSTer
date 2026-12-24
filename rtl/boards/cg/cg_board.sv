@@ -1,7 +1,7 @@
 //============================================================================
 //  cg_board - China Gate and the Sai Yu Gou Ma Roku bootlegs
 //  Copyright (C) 2026 Rodimus
-//  Based on MAME chinagat.cpp (BSD-3-Clause, Paul Hampson)
+//  Based on MAME chinagat.cpp (BSD-3-Clause, Nicola Salmoria, Paul Hampson, Quench)
 //
 //  RAM pool: 0 shared (A main, B sub / hiscore while paused), 1 sound, 3 text, 4 background, 6 sprites, 7 palette.
 //  ROM readers: 0 main, 2 sound, 3 i8748; the sub CPU's program comes through the row cache (subrom_*).

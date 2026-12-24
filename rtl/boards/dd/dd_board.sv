@@ -1,7 +1,7 @@
 //============================================================================
 //  dd_board - Double Dragon, its bootlegs and the games converted from it
 //  Copyright (C) 2026 Rodimus
-//  Based on MAME ddragon.cpp (BSD-3-Clause, Philip Bennett, Carlos A. Lozano, Rob Rosenbrock, Phil Stroffolino, Ernesto Corvi, David Haywood)
+//  Based on MAME ddragon.cpp (BSD-3-Clause, Philip Bennett, Carlos A. Lozano, Rob Rosenbrock, Phil Stroffolino, Ernesto Corvi, David Haywood, R. Belmont)
 //
 //  RAM pool: 0 work (B hiscore), 1 sound, 2 sprite CPU (bootlegs), 3 text, 4 background, 5 shared (A main, B sprite CPU),
 //  6 sprites, 7 palette. ROM readers: 0 main, 2 sound, 3 sprite CPU.
